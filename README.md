@@ -120,7 +120,7 @@ The current category charts refer to the reported category dimension. A recommen
 
 ### 1. AQI Overview
 
-![AirGuard 360 Overview dashboard](dashboards/screenshots/Overview.webp)
+![Overview Dashboard](Screenshots/Overview.png)
 
 - Average AQI **120.08**, within the Moderate numeric band.
 - Maximum recorded AQI **494**.
@@ -132,7 +132,7 @@ The pie chart titled “Avg AQI” displays proportions of category averages, no
 
 ### 2. City Analysis
 
-![AirGuard 360 City Analysis dashboard](dashboards/screenshots/cityAnalysis.webp)
+![City Analysis Dashboard](Screenshots/cityAnalysis.png)
 
 | Metric | Result |
 | --- | ---: |
@@ -149,7 +149,7 @@ The relative change is calculated as `(117.73 - 122.43) / 122.43 × 100`. It des
 
 ### 3. Pollutant Analysis
 
-![AirGuard 360 Pollutant dashboard](dashboards/screenshots/pollutants.webp)
+![Pollutant Analysis Dashboard](Screenshots/pollutants.png)
 
 | Reported prominent pollutant label | Share of readings |
 | --- | ---: |
